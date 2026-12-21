@@ -1,0 +1,6 @@
+{
+  "name": "Bingo Card Generator",
+  "description": "Free printable bingo card generator for custom word lists and classic 1-75 number cards. Create up to 50 unique cards and print or save as PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

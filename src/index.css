@@ -1,0 +1,197 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Accessible disclosure chevron styling */
+details > summary {
+  list-style: none;
+}
+
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Dedicated print layout: only bingo cards appear, crisp black-on-white */
+.print-only-cards {
+  display: none;
+}
+
+@media print {
+  @page {
+    size: auto;
+    margin: 0.45in;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only-cards {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  .print-sheet {
+    page-break-after: always;
+    break-after: page;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0;
+  }
+
+  .print-sheet:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+
+  .print-sheet-1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 9.6in;
+  }
+
+  .print-sheet-2 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.35in;
+    align-content: start;
+  }
+
+  .print-sheet-4 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.25in;
+    align-content: start;
+  }
+
+  .print-card-box {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    border: 2.5px solid #000000 !important;
+    border-radius: 0 !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+    box-shadow: none !important;
+    padding: 12px;
+  }
+
+  .print-sheet-1 .print-card-box {
+    padding: 20px;
+  }
+
+  .print-card-header {
+    border-bottom: 2px solid #000000;
+    padding-bottom: 8px;
+    margin-bottom: 8px;
+  }
+
+  .print-card-grid {
+    display: grid;
+    width: 100%;
+    border-top: 2px solid #000000;
+    border-left: 2px solid #000000;
+  }
+
+  .print-card-cell {
+    border-right: 2px solid #000000;
+    border-bottom: 2px solid #000000;
+    color: #000000 !important;
+    background: #ffffff !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    word-break: break-word;
+    overflow-wrap: anywhere;
+    line-height: 1.18;
+    font-weight: 600;
+    padding: 6px;
+  }
+
+  .print-sheet-1 .print-card-cell {
+    min-height: 1.35in;
+    font-size: 16pt;
+    padding: 10px;
+  }
+
+  .print-sheet-2 .print-card-cell {
+    min-height: 0.7in;
+    font-size: 11.5pt;
+    padding: 6px;
+  }
+
+  .print-sheet-4 .print-card-cell {
+    min-height: 0.62in;
+    font-size: 8.5pt;
+    padding: 4px;
+  }
+
+  .print-col-head {
+    background: #000000 !important;
+    color: #ffffff !important;
+    font-weight: 800;
+    text-align: center;
+    padding: 5px 2px;
+    border-right: 2px solid #000000;
+    letter-spacing: 0.08em;
+  }
+
+  .print-col-head:last-child {
+    border-right: none;
+  }
+
+  .print-free-cell {
+    font-weight: 800 !important;
+    letter-spacing: 0.06em;
+    background: #f3f4f6 !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
