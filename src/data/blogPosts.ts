@@ -22,7 +22,7 @@ export const BLOG_POSTS: BlogPost[] = [
       'Turn vocabulary reviews, math facts, and science units into high-energy classroom games using custom printable bingo cards.',
     category: 'Education',
     readTime: '5 min read',
-    publishedDate: 'November 14, 2026',
+    publishedDate: 'December 22, 2026',
     sections: [
       {
         heading: 'Why bingo works so well for active learning',
@@ -61,7 +61,7 @@ export const BLOG_POSTS: BlogPost[] = [
       'Make gift opening lively and effortless with creative baby shower bingo word lists, hosting tips, and simple prize ideas.',
     category: 'Celebrations',
     readTime: '5 min read',
-    publishedDate: 'November 18, 2026',
+    publishedDate: 'December 23, 2026',
     sections: [
       {
         heading: 'Turn gift opening into a shared celebration',
@@ -99,7 +99,7 @@ export const BLOG_POSTS: BlogPost[] = [
       'Learn the official rules of 75-ball bingo, how B-I-N-G-O columns work, popular winning patterns, and tips for calling a smooth game.',
     category: 'Guides',
     readTime: '5 min read',
-    publishedDate: 'November 22, 2026',
+    publishedDate: 'December 23, 2026',
     sections: [
       {
         heading: 'Understanding the classic 75-ball bingo card',
@@ -137,7 +137,7 @@ export const BLOG_POSTS: BlogPost[] = [
       'Practical tips for writing clean word lists, picking the right grid size, balancing card uniqueness, and formatting text so every square stays readable.',
     category: 'Guides',
     readTime: '5 min read',
-    publishedDate: 'November 27, 2026',
+    publishedDate: 'December 24, 2026',
     sections: [
       {
         heading: 'Start with a concise, well-balanced word pool',
@@ -175,7 +175,7 @@ export const BLOG_POSTS: BlogPost[] = [
       'Host a cozy holiday round of Christmas bingo with festive prizes, family-friendly rules, and a ready-to-use seasonal word list.',
     category: 'Holidays',
     readTime: '5 min read',
-    publishedDate: 'December 2, 2026',
+    publishedDate: 'December 25, 2026',
     sections: [
       {
         heading: 'An effortless holiday tradition everyone can play',
@@ -212,7 +212,7 @@ export const BLOG_POSTS: BlogPost[] = [
       'Get sharp black-and-white borders, avoid split pages, save ink, and reuse your printable bingo cards all year with these quick setup tips.',
     category: 'Tips',
     readTime: '5 min read',
-    publishedDate: 'December 6, 2026',
+    publishedDate: 'December 25, 2026',
     sections: [
       {
         heading: 'Choose the right cards-per-page layout first',
@@ -251,7 +251,7 @@ export const BLOG_POSTS: BlogPost[] = [
       'Keep rainy afternoons, birthday parties, and road trips fun with simple 3x3 bingo cards designed especially for young readers and kids.',
     category: 'Family',
     readTime: '5 min read',
-    publishedDate: 'December 9, 2026',
+    publishedDate: 'December 26, 2026',
     sections: [
       {
         heading: 'Why kids love playing bingo together',
@@ -288,7 +288,7 @@ export const BLOG_POSTS: BlogPost[] = [
       'Energize onboarding sessions, holiday lunches, and hybrid team socials with clever, lighthearted printable office bingo cards.',
     category: 'Work',
     readTime: '5 min read',
-    publishedDate: 'December 12, 2026',
+    publishedDate: 'December 27, 2026',
     sections: [
       {
         heading: 'Skip awkward icebreakers with a genuinely fun game',
@@ -324,7 +324,7 @@ export const BLOG_POSTS: BlogPost[] = [
       'Go beyond reading words straight from a list. Use these five creative bingo strategies to deepen comprehension across ELA and world languages.',
     category: 'Education',
     readTime: '5 min read',
-    publishedDate: 'December 15, 2026',
+    publishedDate: 'December 27, 2026',
     sections: [
       {
         heading: 'Move from simple scanning to real comprehension',
@@ -362,7 +362,7 @@ export const BLOG_POSTS: BlogPost[] = [
       'Everything you need for a cozy, laughter-filled bingo night at home—card prep, snacks, low-cost prizes, pacing, and fun tie-breaker rules.',
     category: 'Family',
     readTime: '5 min read',
-    publishedDate: 'December 18, 2026',
+    publishedDate: 'December 28, 2026',
     sections: [
       {
         heading: 'Plan a simple setup that feels wonderfully festive',

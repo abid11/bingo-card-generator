@@ -18,9 +18,9 @@ function normalizePath(pathname: string): string {
   return cleaned || '/';
 }
 
-export default function App() {
+export default function App({ initialPath }: { initialPath?: string } = {}) {
   const [currentPath, setCurrentPath] = useState<string>(() =>
-    normalizePath(window.location.pathname)
+    normalizePath(initialPath ?? (typeof window !== 'undefined' ? window.location.pathname : '/'))
   );
   const generatorSectionRef = useRef<HTMLElement | null>(null);
   const pendingScrollToGenerator = useRef(false);
